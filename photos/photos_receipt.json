@@ -1,0 +1,59 @@
+{
+ "slug": "qs-your-daddy-bbq-maize",
+ "biz": "Q's Your Daddy BBQ & Catering",
+ "detail_name": "Q\u2019s Your Daddy\u2019s BBQ and Catering",
+ "matched_name": "Q\u2019s Your Daddy\u2019s BBQ and Catering",
+ "matched_addr": "5125 N Maize Rd, Maize, KS 67101",
+ "fid": "0x87bb21739e2666d7:0xc287cab9ca15d86a",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-07T06:01:09-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdAa0gnyQtqTe3NKs97n3etaxCfLlBsBu82Wn6F7gIMgJa8i6DTsRpp7reCU8IA5wIgT_5yX9yVjHtarNWN3Ef4FMhqiJipAYg24VwCSIaXqhtpwRoDXZFVGwQsE030SBOzgZeBMBqxKqLk=w900-h675-p-k-no",
+   "bytes": 80569,
+   "w": 900,
+   "h": 675,
+   "sha256": "4ef3cc3c127e2464",
+   "alt": "Q's Your Daddy BBQ & Catering storefront at 5125 N Maize Rd, Maize KS, with the roof sign and lit OPEN neon"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLebq2lB_mSdwt8ruKILhseoG8qGK3jTPqomUNHAL5VOKsolm7J2RtJgpg8lTE4jUfeY30EaUOTl38jjOYIY2G4OKSZWeijQru-d2lV0AfF95lBhJImUKLzYpj8mTxlPX3yRNg64ICLMrfkj=w900-h675-p-k-no",
+   "bytes": 126640,
+   "w": 900,
+   "h": 675,
+   "sha256": "0b252a6a57a88655",
+   "alt": "Dining room of Q's Your Daddy BBQ & Catering with red booths and the SYL'S RESTAURANT wall sign honoring the owner's grandparents"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctjxjL8Bdv2YY6OGTsqZeMidTPQNirr7nqvU5CkR7LH_H32bFAc0z535GainNx7KgfHCpPWtBlwnT6lgkvYInNZACIuqQRd2BsM9m4nnqJ6GjLV93U1zTaMbjOA6XpCjVC2Z1j6h322HO5=w900-h675-p-k-no",
+   "bytes": 233309,
+   "w": 900,
+   "h": 675,
+   "sha256": "c36c60d68ce96149",
+   "alt": "Barbecue plate from Q's Your Daddy BBQ & Catering \u2014 sliced smoked meat, corn pudding, beans and sauce on butcher paper"
+  },
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLe7STpWtjZTlKrK1Qknsv_yNDs-iW0WcDNPsiN7sNpzP4NUKXOqoZVTss-MhFXjuaqMYwvGq0qN_zy9bnxyh8ZUbwDHihqHQcTU4bkmd4yKW1hs9TTLcLWqQyzDze0YwKM-K_XkOkT93W5u=w900-h675-p-k-no",
+   "bytes": 77747,
+   "w": 900,
+   "h": 675,
+   "sha256": "649de49033f5cabe",
+   "alt": "Creamy corn pudding with bacon from the Q's Your Daddy BBQ & Catering side menu"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdrH24FATrYpkrKLWZ08z5YGM3PxERFCVn3GZmF492IA0TP18P2RibkFbFlf1WDrc_TdajzbOvXb29bqzo6rcn19u_VSdYygbQFq1C9DPsG_OFS_LhJ0SsmZXt5eaSy1umQf9U7y86GRxFW=w900-h675-p-k-no",
+   "bytes": 213598,
+   "w": 900,
+   "h": 675,
+   "sha256": "76eb73f302e70ab5",
+   "alt": "Loaded nachos with pulled meat, cheese, jalapenos and olives from Q's Your Daddy BBQ & Catering"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
