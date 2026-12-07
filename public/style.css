@@ -76,7 +76,7 @@ li{margin-bottom:6px}
 .hours{border-collapse:collapse;margin:6px 0 18px}
 .hours td{padding:7px 18px 7px 0;border-bottom:1px solid var(--line);font-size:.98rem}
 .hours td:first-child{font-weight:700;color:var(--char);letter-spacing:.04em}
-.hours tr.su td{color:var(--gold)}
+.hours tr.su td{color:#8a6508}
 
 /* map */
 .map{margin-top:18px;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 4px 14px rgba(33,29,26,.12)}
